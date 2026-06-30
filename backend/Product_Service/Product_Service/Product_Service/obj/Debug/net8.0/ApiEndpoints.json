@@ -1,0 +1,124 @@
+[
+  {
+    "ContainingType": "Product_Service.Controllers.Cart",
+    "Method": "AddToCart",
+    "RelativePath": "Cart/AddToCart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.CartModel\u002BGetCartDetailData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.Cart",
+    "Method": "Checkout",
+    "RelativePath": "Cart/Checkout",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.CartModel\u002BCheckoutParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.Cart",
+    "Method": "DeleteAllItem",
+    "RelativePath": "Cart/DeleteAllItem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.CartModel\u002BDeleteAllItemParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.Cart",
+    "Method": "DeleteOneItem",
+    "RelativePath": "Cart/DeleteOneItem",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.CartModel\u002BDeleteOneItemParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.Cart",
+    "Method": "GetCart",
+    "RelativePath": "Cart/GetCart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.CartModel\u002BGetCartParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.Cart",
+    "Method": "UpdateCart",
+    "RelativePath": "Cart/UpdateCart",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.CartModel\u002BGetCartDetailData",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.CProduct",
+    "Method": "GetProduct",
+    "RelativePath": "Product/GetProduct",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Product_Service.Controllers.CProduct",
+    "Method": "GetProductDetailData",
+    "RelativePath": "Product/GetProductDetailData",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "data",
+        "Type": "Product_Service.Models.Main.ProductModel\u002BGetProductDetailParam",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
